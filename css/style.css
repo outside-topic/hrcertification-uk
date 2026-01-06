@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary: #051a17;
+    --secondary: #0c2d27;
+    --accent: #d4af37;
+    --accent-hover: #b8962e;
+    --text-light: #f1f5f9;
+    --text-muted: #94a3b8;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.04);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* Utility Classes */
+.section-padding {
+    padding: 100px 0;
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+.border-accent {
+    border: 1px solid var(--accent) !important;
+}
+
+.glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    transition: var(--transition);
+}
+
+.glass-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+/* Navbar */
+.navbar {
+    transition: var(--transition);
+    z-index: 1000;
+}
+
+.nav-link {
+    font-weight: 500;
+    position: relative;
+    opacity: 0.8;
+}
+
+.nav-link:hover {
+    opacity: 1;
+    color: var(--accent) !important;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+    color: var(--primary);
+    box-shadow: 0 0 20px rgba(255, 171, 0, 0.4);
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero-stat h3 {
+    font-size: 2.5rem;
+}
+
+.hero-image-wrapper {
+    position: relative;
+}
+
+.hero-image-wrapper::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: var(--accent);
+    border-radius: 50%;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+/* Filter Bar */
+.filter-section .form-select, 
+.filter-section .form-control {
+    border: none !important;
+    background: transparent !important;
+    color: var(--text-light) !important;
+}
+
+.filter-section .form-select option {
+    background-color: var(--secondary);
+}
+
+/* Cards */
+.cert-card i {
+    font-size: 0.9rem;
+}
+
+.program-card .icon-box {
+    width: 80px;
+    height: 80px;
+    background: var(--secondary);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: var(--transition);
+}
+
+.program-card:hover .icon-box {
+    background: var(--accent);
+    color: var(--primary) !important;
+    transform: rotate(10deg);
+}
+
+.icon-circle {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+    transition: var(--transition);
+    color: var(--accent);
+}
+
+.icon-circle:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+/* Footer */
+
+.footer-link{
+    color: var(--text-light);
+}
+
+.footer-link:hover {
+    color: var(--accent) !important;
+    padding-left: 5px;
+}
+
+/* Animations */
+[data-gsap="fade-up"] {
+    opacity: 1;
+    transform: translateY(30px);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+    .display-3 {
+        font-size: 2.5rem;
+    }
+    .navbar-collapse {
+        background: var(--secondary);
+        padding: 20px;
+        border-radius: 15px;
+        margin-top: 10px;
+    }
+}

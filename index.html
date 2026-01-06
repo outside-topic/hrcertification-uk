@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Excellence | World Academy Certifications</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- CSS Dependencies -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- GSAP Libs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-card m-3">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand text-light fw-bold fs-3" href="#">
+                <span class="text-accent">WORLD</span> ACADEMY
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="fas fa-bars text-light"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link text-light px-3" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-light px-3" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link text-light px-3" href="#short-programs">Short Programs</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn-primary" href="#contact">Enroll Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section section-padding d-flex align-items-center" style="min-height: 100vh; background: radial-gradient(circle at 10% 20%, rgba(12, 45, 39, 1) 0%, rgba(5, 26, 23, 1) 90%);">
+        <div class="container">
+            <div class="row align-items-center mt-5">
+                <div class="col-lg-7">
+                    <h5 class="text-accent mb-3 fw-bold">#1 HR GLOBAL ACADEMY</h5>
+                    <h1 class="display-3 fw-bold mb-4">Elevate Your Career with <br><span class="text-accent">HR Excellence</span></h1>
+                    <p class="lead mb-5">Master Global HR Standards with World Academy. Internationally recognized certifications and specialized programs designed for the modern workplace.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#certifications" class="btn-primary">Explore Certifications</a>
+                        <a href="#" class="btn glass-card text-light border-0 px-4 py-3"><i class="fas fa-play me-2 text-accent"></i> Watch Intro</a>
+                    </div>
+                    <div class="mt-5 d-flex gap-4">
+                        <div class="hero-stat">
+                            <h3 class="fw-bold text-accent mb-0">15+</h3>
+                            <p class="small">Global Certs</p>
+                        </div>
+                        <div class="hero-stat">
+                            <h3 class="fw-bold text-accent mb-0">50k+</h3>
+                            <p class="small">Alumni</p>
+                        </div>
+                        <div class="hero-stat">
+                            <h3 class="fw-bold text-accent mb-0">120+</h3>
+                            <p class="small">Countries</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-image-wrapper p-4 glass-card">
+                        <div id="hero-img-container" style="height: 400px; border-radius: 15px; background: rgba(0,0,0,0.2); overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop" alt="HR Professionals" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h5 class="text-accent fw-bold">ELITE PROGRAMS</h5>
+                <h2 class="section-title text-light">Global HR Certifications</h2>
+                <p class="mx-auto" style="max-width: 700px;">Elevate your professional standing with our globally recognized HR certification programs. Designed for different career stages and specializations.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Certification Card 1: HRBP -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 position-relative overflow-hidden cert-card">
+                        <div class="card-badge bg-accent text-primary fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">MOST POPULAR</div>
+                        <h3 class="fw-bold mb-3 h4">HRBP®</h3>
+                        <h5 class="text-accent mb-3 small">Certified Human Resource Business Partner</h5>
+                        <p class="mb-4 small">Master the strategic role of HR in business growth. Transform from an administrative role to a strategic business partner.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Strategic HR Management</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Business Acumen</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Change Management</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Senior</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification Card 2: CHRP -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 cert-card">
+                        <div class="card-badge bg-white bg-opacity-10 text-light fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">GLOBAL STANDARD</div>
+                        <h3 class="fw-bold mb-3 h4">CHRP®</h3>
+                        <h5 class="text-accent mb-3 small">Certified Human Resource Professional</h5>
+                        <p class="mb-4 small">Ideal for early to mid-career HR professionals looking to strengthen their foundational knowledge and core competencies.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Core HR Functions</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Labor Laws & Ethics</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Employee Relations</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Professional</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification Card 3: CHRG -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 cert-card">
+                        <div class="card-badge bg-white bg-opacity-10 text-light fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">COMPREHENSIVE</div>
+                        <h3 class="fw-bold mb-3 h4">CHRG®</h3>
+                        <h5 class="text-accent mb-3 small">Certified Human Resource Generalist</h5>
+                        <p class="mb-4 small">A 360-degree approach to HR management, covering all operational and tactical aspects for versatile HR professionals.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> End-to-end HR Ops</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Policy Development</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Talent Acquisition</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Generalist</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification Card 4: DHRM -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 cert-card">
+                        <div class="card-badge bg-white bg-opacity-10 text-light fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">DIPLOMA</div>
+                        <h3 class="fw-bold mb-3 h4">DHRM</h3>
+                        <h5 class="text-accent mb-3 small">Diploma in Human Resource Management</h5>
+                        <p class="mb-4 small">Balanced blend of theory and practice for those seeking a formal qualification in the field of HR management.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> HR Fundamentals</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Organizational Behavior</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Performance Management</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Diploma</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification Card 5: PGDHRM -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 cert-card">
+                        <div class="card-badge bg-white bg-opacity-10 text-light fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">ADVANCED</div>
+                        <h3 class="fw-bold mb-3 h4">PGDHRM</h3>
+                        <h5 class="text-accent mb-3 small">Post Graduate Diploma in HR Management</h5>
+                        <p class="mb-4 small">Advanced level specialized program designed for graduates and working professionals aiming for senior HR roles.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Strategic Leadership</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Advanced HR Analytics</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Global HR Strategy</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Post-Graduate</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification Card 6: CKPIS -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="glass-card p-4 h-100 cert-card">
+                        <div class="card-badge bg-white bg-opacity-10 text-light fw-bold px-3 py-1 rounded-pill small mb-3 display-inline-block" style="width: fit-content;">SPECIALIST</div>
+                        <h3 class="fw-bold mb-3 h4">CKPIS®</h3>
+                        <h5 class="text-accent mb-3 small">Certified KPI Specialist</h5>
+                        <p class="mb-4 small">Master the art of performance measurement. Learn to design, implement, and manage effective KPI systems.</p>
+                        <ul class="text-light mb-4 small">
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> KPI Selection & Design</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Performance Dashboards</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-accent me-2"></i> Data-Driven Reporting</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <span class="fw-bold small">Level: Expert</span>
+                            <a href="#" class="text-accent fw-bold small">Learn More <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="https://worldacademy.uk/courses?group=26" class="btn-primary px-5">View All Programs</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Program Delivery Highlights -->
+    <section class="section-padding py-5" style="background: rgba(212, 175, 55, 0.05); border-top: 1px solid rgba(212, 175, 55, 0.1); border-bottom: 1px solid rgba(212, 175, 55, 0.1);">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="icon-circle bg-accent rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px; min-width: 60px;">
+                            <i class="fas fa-user-clock fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-0">Self-Paced Learning</h5>
+                            <p class="small  mb-0">Study at your own convenience anywhere, anytime.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="icon-circle bg-accent rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px; min-width: 60px;">
+                            <i class="fas fa-video fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-0">Live Online Sessions</h5>
+                            <p class="small  mb-0">Interact with global experts through live interactive classes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="icon-circle bg-accent rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px; min-width: 60px;">
+                            <i class="fas fa-desktop fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-0">Dedicated Learning Portal</h5>
+                            <p class="small  mb-0">Access all resources in one unified, state-of-the-art portal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Short Programs Section -->
+    <section id="short-programs" class="section-padding" style="background: rgba(12, 45, 39, 0.5);">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h5 class="text-accent fw-bold">NICHES & TRENDS</h5>
+                    <h2 class="fw-bold text-light">HR Related Short Programs</h2>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <p class="mb-0">Specialized micro-credentials to bridge your skill gaps in record time.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Short Program 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="glass-card p-4 text-center program-card">
+                        <div class="icon-box mb-3 text-accent fs-1">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Talent Analytics</h5>
+                        <p class="small mb-0">Use data to drive HR decisions and ROI.</p>
+                    </div>
+                </div>
+                <!-- Short Program 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="glass-card p-4 text-center program-card">
+                        <div class="icon-box mb-3 text-accent fs-1">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Employee Wellbeing</h5>
+                        <p class="small mb-0">Create a culture of health and productivity.</p>
+                    </div>
+                </div>
+                <!-- Short Program 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="glass-card p-4 text-center program-card">
+                        <div class="icon-box mb-3 text-accent fs-1">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Digital Transformation</h5>
+                        <p class="small mb-0">HR's role in the digital age.</p>
+                    </div>
+                </div>
+                <!-- Short Program 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="glass-card p-4 text-center program-card">
+                        <div class="icon-box mb-3 text-accent fs-1">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Modern Labor Laws</h5>
+                        <p class="small mb-0">Stay compliant with global standards.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn-primary px-5">View All Short Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Footer CTA -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass-card p-5 text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(12, 45, 39, 0.1) 100%); border: 1px solid rgba(212, 175, 55, 0.2);">
+                <div class="position-absolute top-0 start-0 w-100 h-100" style="background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png'); opacity: 0.05; pointer-events: none;"></div>
+                <h2 class="display-5 fw-bold mb-4">Start Your Global HR <span class="text-accent">Journey Today</span></h2>
+                <p class="lead mb-5 mx-auto" style="max-width: 700px;">Join 50,000+ HR professionals who have transformed their careers with World Academy's internationally recognized certifications.</p>
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="#certifications" class="btn-primary px-5 py-3 fs-5">Get Started Now</a>
+                    <a href="#" class="btn glass-card text-light border-accent px-5 py-3 fs-5">Download Brochure</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="section-padding pb-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="text-light fw-bold fs-3 mb-4 d-block" href="#">
+                        <span class="text-accent">WORLD</span> ACADEMY
+                    </a>
+                    <p class="mb-4">Empowering HR professionals worldwide with knowledge, certification, and a global network of excellence.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light fs-5"><i class="fab fa-facebook-f text-accent"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="fab fa-linkedin-in text-accent"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="fab fa-twitter text-accent"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="fab fa-instagram text-accent"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Certifications</h5>
+                    <ul class="small">
+                        <li class="mb-2"><a href="#" class="footer-link">HRBP®</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">CHRP®</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">HRRL®</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Specialized Certs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="small">
+                        <li class="mb-2"><a href="#" class="footer-link">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Partner Program</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Contact Us</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Book a Free Consultation</h5>
+                    <p class="small mb-4">Not sure which program is right for you? Talk to our HR career experts today.</p>
+                    <a href="#" class="btn-primary w-100 text-center py-3">Schedule a Call <i class="fas fa-calendar-alt ms-2"></i></a>
+                    <div class="mt-4 d-flex align-items-center gap-2">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-headset text-accent fs-3"></i>
+                        </div>
+                        <div>
+                            <p class="mb-0 small fw-bold">Support Hotline</p>
+                            <p class="mb-0 small text-accent">+44 20 1234 5678</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-5 mb-4 border-secondary opacity-25">
+            <div class="text-center small">
+                <p>© 2026 World Academy. All rights reserved. Designed for HR Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
